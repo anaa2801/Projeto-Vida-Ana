@@ -16,9 +16,9 @@ for (let i = 0; i < botoes.length; i++) {
 
 const contadores = document.querySelectorAll(".contador");
 const tempoObjetivo1 = new Date("2026-11-18T00:00:00");
-const tempoObjetivo2 = new Date("2026-11-12T00:00:00");
+const tempoObjetivo2 = new Date("2026-12-11T00:00:00");
 const tempoObjetivo3 = new Date("2027-01-28T00:00:00");
-const tempoObjetivo4 = new Date("2026-03-01T00:00:00");
+const tempoObjetivo4 = new Date("2027-03-01T00:00:00");
 
 const tempos = [tempoObjetivo1, tempoObjetivo2, tempoObjetivo3, tempoObjetivo4];
 
